@@ -1,4 +1,4 @@
-**> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > # THE SIKKIM NEWS INFO**<br>
+<center>** # THE SIKKIM NEWS INFO**</center><br>
 **# Created by NISIM SUBBA**<br>
 **# Use for sharing News and Information**<br>
 **# Branch Thesikkimnewsinfo group **<br>
